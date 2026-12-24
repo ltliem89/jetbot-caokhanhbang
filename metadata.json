@@ -1,0 +1,10 @@
+{
+  "description": "Interactive 3D simulation of the Waveshare JetBot ROS AI Kit visualizing dual-controller architecture (Jetson Nano + RP2040), real-time data flows, sensor array, and FP32 vs TensorRT FP16 AI inference benchmarks.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "name": "Waveshare JetBot 3D Robotics Simulation",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
